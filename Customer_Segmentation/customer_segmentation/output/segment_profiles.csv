@@ -1,0 +1,6 @@
+Cluster,Customers,Avg_Age,Avg_Income_k,Avg_Spending,Segment
+0,41,42.6,26.5,20.6,"C0: Low income, low spending"
+1,67,37.9,56.2,49.3,"C1: Average income, average spending"
+2,35,40.1,86.2,18.2,"C2: High income, low spending"
+3,35,30.9,89.5,83.0,"C3: High income, high spending"
+4,42,26.4,27.3,76.5,"C4: Low income, high spending"
